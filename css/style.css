@@ -1,0 +1,600 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "open Sans" ,sans-serif;
+}
+
+    /* background-color: #f0f0f0;
+    color: #333;
+} */
+.hdder-sec{
+    background-color: #17B5EA;
+    /* padding: 20px 0px; */
+    padding-bottom: 15px;
+}
+.hdder-sec:hover{
+    background-color: #3BB879;
+}
+.logo{
+    float: right;
+    font-size: 30px;
+}
+.ul-link{
+    float: left;
+    list-style-type: none;
+    margin-top: 20px; 
+    direction: rtl;
+}
+.clear{
+    clear: both;
+}
+.logo img{
+    width:170px;
+    height:50px;
+    margin-top: 18px;
+}
+.ul-link li{
+    display: inline-block;
+    margin-right: 20px;
+}
+.ul-link li a{
+    color: #000;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    word-spacing:1.2;
+}
+.active{
+      margin-left: 25px;
+}
+.A{
+    background-color: #FEC013;
+    border-radius:30px;
+    padding: 10px;
+}
+.hdder-sec .ul-link li a:hover{
+    color:#2c6dce;
+    transition: 0.3s;
+}
+
+ .hero-sec{
+    background-image: url("../images/colorful-school-supplies-shopping-basket-gray-background-with-copy-text-space-stack-books-with-colorful-covers-concept-returning-school-new-academic-year.jpg"); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:90vh;
+    position: relative;  /* لتحريك الابن داخل ابوه*/
+ }
+.overlay1{
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;   
+    background-color: rgba(0,0,0,.10); 
+}  
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* .hero-content{
+    float:right;
+    /* float: left; 
+    /* text-align: center;  
+    /* margin-top:175px;    
+    margin-left: 100px; 
+     direction: ltr;  
+     padding: 20px auto; 
+    padding-left: 650px;
+}*/
+ .hero-content{
+    margin-top: 175px;  
+} 
+  .hero-content h1{
+    color:#131212;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-left: 740px;  
+}  
+
+.hero-content h1:hover{
+    color:#FEC013
+}
+ .hero-content p{
+    color: #131212;
+    font-size: 23px;
+    margin-bottom: 30px;
+    margin-left: 650px;
+} 
+ .hero-content a{
+    background-color: #17B5EA;
+    color: #000;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 850px;  
+     /* float: right; */
+} 
+.hero-content a:hover{
+    color: #fff;
+    background-color: orange;
+    transition: 0.3s;
+    text-decoration: underline;
+    transform: scale(1.1) translateY(-5px);
+}
+.about-sec{
+    padding:70px 0px;
+    background-color: #eee; 
+    margin-bottom: 50px;
+}
+.boxs{
+    display: flex;
+}
+.boxs .box{
+    flex:1;
+    padding: 20px;
+    text-align: center;
+    background-color:#17B5EA;  
+    margin-left: 20px;
+    transition: all 0.3s ease;
+}
+.boxs .box:hover{
+    box-shadow: -6px 17px 36px 2px rgba(5,24,42,0.75);
+    -webkit-box-shadow:-6px 17px 36px 2px rgba(5,24,42,0.75);
+    -moz-box-shadow:-6px 17px 36px 2px rgba(5,24,42,0.75);
+    transform: translate(-21px,-13px) scale(1.4,1.4);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.box img{
+    width:76px;
+    height: 72px;
+    margin-bottom: 20px;
+    display: inline-block;
+    border-radius: 50%;
+
+}
+.box h1{
+    color:#fff;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.box p{
+    color:#fff;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: justify;
+    word-spacing: 1.2px;
+
+}
+.Services{
+    background-color: #eee;
+    padding: auto;
+
+}
+.Services h4{
+    text-align:center ;
+    font-size: 30px;
+    color: #000;
+    margin-bottom:20px ;
+}
+.Services h1{
+    text-align: center;
+    font-size: 20px;
+    color:#4d8ada;
+    margin-bottom: 30px;
+}
+.fa-ar{
+    font-size: 30px;
+    color: aqua;
+    margin-right: 5px;
+}
+.news-boxs{
+    display: flex;
+}
+.new-box{
+    flex: 1;
+    /* padding: 20px; */
+    margin-left: 20px;
+     background-color: #4da8da; 
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.new-box:hover{
+  -webkit-animation: slide-top 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    animation: slide-top 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.img-box1{
+    background-image: url("../images/gradient-back-school-background-with-blackboard-supplies_23-2149484535.avif");
+    min-height: 230px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    order: 1;
+     position: relative; 
+}
+.img-box2{
+    background-image: url("../images/collage-about-childhood-concept_23-2150169413.avif");
+    min-height: 230px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    order: 2;
+    position:relative;
+}
+.img-box3{
+    background-image: url("../images/لقطة\ شاشة_15-6-2025_21206_www.freepik.com.jpeg");
+    min-height: 230px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    order: 3;
+    position: relative;
+}
+.text-box{
+    background-color: #F2F2f2;
+    padding: 25px;
+}
+.text-box h2{
+    font-size: 23px;
+    color:#0065F8;
+    margin-bottom: 10px;
+    text-align: right;
+}
+.text-box p{
+    font-size: 18px;
+    color:#000;
+    line-height: 1.5;
+    text-align: right;
+    word-spacing: 1.2px;
+    margin-bottom: 30px;
+}
+.text-box .btn-news{
+     background-color:#0065F8; 
+    color:#fff;
+    padding: 10px 20px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center !important;
+}
+.new-box span{
+    position: absolute;
+    background: rgba(231,177,10,1);
+    color: #454545;
+    padding: 5px 15px;
+    left: 0px;
+    top: 0px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 22px;
+}
+/* animation */
+
+
+    @-webkit-keyframes slide-top{
+
+    0% {
+    -webkit-transform: translateY(0);
+        transform: translateY(0);
+    }
+    100%{
+    -webkit-transform: translateY(-100px);
+        transform: translateY(-100px);}
+
+}
+
+@keyframes slide-top{
+    0%{-webkit-transform: translateY(0);
+        transform: translateY(0);
+        
+    }
+    100%{
+        -webkit-transform: translateY(-100px);
+        transform: translateY(-100px);
+    }
+}
+
+
+.goles-sec{
+    background-image:url(../images/school-composition-with-white-round-podium_107791-33274.avif) ; 
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size:cover;
+    height:60vh;
+    position: relative;
+    margin-top: 40px;
+}
+.overlay{
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+     background-color: rgba(0,0,0,.30);
+}
+
+.info-gols{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.info-gols h3{
+    color:orange;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom:13px;
+}
+
+.info-gols p{
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.goles-boxs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gols-box{
+    flex: 1;
+    text-align: center;
+    display: flex;
+}
+
+.gols-box i{
+    font-size: 50px;
+    color:#EBB02D;
+    font-weight: 500;
+    display: inline-block;
+    margin-left: 20px;
+    transition: 0,2s;
+
+}
+.gols-box i:hover{
+    transform: scale(1.1);
+}
+.number{
+    margin-left: 20px;
+}
+.gols-box .number h1{
+    font-size: 30px;
+    color:#fff;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.gols-box .number p{
+    font-size: 20px;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.parants{
+    background-color: #eee;
+    padding: 70px 0px;
+    margin-bottom: 50px;
+}
+
+.info-parants{
+    text-align: center;
+}
+
+.info-parants h4{
+    font-size: 30px;
+    color: #454545;
+    margin-bottom: 20px;
+}
+.info-parants h4 i{
+    font-size: 25px;
+    color: #0065F8;
+    margin-right: 10px;
+}
+.info-parants strong{
+    font-size: 20px;
+    color: #0065F8;
+    font-weight: bold;
+}
+
+.parants-boxs{
+    display: flex;
+    flex-wrap: wrap;
+}
+.parents-box{
+    width: 45%;
+    margin-left: 20px;
+    display: flex;
+    margin-bottom: 20px;
+}
+.parents-box img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 20px;
+    transition: all 0.3s ease;
+}
+.parents-box img:hover{
+    transform: scale(1.1);
+}
+.parents-content{
+     background-color: #F2F2F2;
+    padding: 15px;
+    flex: 4;
+}
+.parents-content h2{
+    font-size: 20px;
+    color: #0065F8;
+    margin-bottom: 10px;
+}
+
+.parents-content p{
+    font-size: 18px;
+    color: #000;
+    line-height: 1.5;
+    word-spacing: 1.2px;
+}
+
+.parents-content ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.parents-content ul li{
+    font-size: 18px;
+    color: #000;
+    margin-right: 10px;
+    
+
+}
+
+.parents-content ul li i{
+    color: #0065F8;
+    margin-right: 10px;
+}
+
+/* ذيل الصفحة */
+
+.footer{
+    padding: 50px 0px;
+    background-color: #F2F2F2;
+}
+.info-footer{
+    text-align: center;
+
+}
+.info-footer h3{
+    font-size: 30px;
+    color: #454545;
+    margin-bottom: 20px;
+}
+
+.info-footer p{
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 20px;
+}
+.info-footer ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.info-footer ul li{
+    font-size: 18px;
+    color: #000;
+    margin-right: 20px;
+}
+.info-footer ul li i{
+    font-size: 27px;
+    color: #2C3333;
+    font-weight: bold;
+    border: 2px solid #2C3333;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.info-footer .fa-facebook-official:hover{
+    color: #3b5998;
+}
+.info-footer .fa-twitter:hover{
+    color: #00aced;
+}
+.info-footer .fa-instagram:hover{
+    color: #bc2a8d;
+}
+.info-footer .fa-whatsapp:hover{
+    color: #34bf49;
+}
+
+
+/*  النوع الاول تجاوب الشاشات  */
+@media (min-width:320px) and (max-width:767px){
+
+    .hdder-sec{
+    background-color: #e64c34;
+}
+    .hero-content h1{
+        margin-left: 20px;
+
+    }
+    .hero-content p{
+        margin-left: 20px;
+    }
+    .hero-content a{
+        margin-left: 30px;
+        background-color: #f55e47 ;
+    }
+     .boxs .box{
+    background-color:#f55e47 ;
+    }
+     .text-box .btn-news{
+    background-color:#f55e47 ; 
+
+    }}
+   
+
+/*  sm النوع التاني small media devices(tablets) */
+
+@media (min-width:768px) and (max-width:991px){
+   .hdder-sec{
+    background-color: rgb(224, 23, 171);
+   }
+     .hero-content h1{
+         margin-left: 200px;
+    }
+    .hero-content p{
+        margin-left: 20px;
+    }
+    .hero-content a{
+        margin-left: 300px;
+        background-color: rgb(224, 23, 171); 
+    }
+    .boxs .box{
+    background-color:rgb(224, 23, 171);
+    }
+    .text-box .btn-news{
+    background-color:rgb(224, 23, 171);
+}}
+
+/* النوع التالت */
+@media (min-width:992px) and (max-width:1199px){
+    .hdder-sec{
+    background-color:#205abd;
+   }
+     .hero-content h1{
+         margin-left: 300px;
+    }
+    .hero-content p{
+        margin-left: 70px;
+    }
+    .hero-content a{
+        margin-left: 400px;
+        background-color:#205abd ;
+    }
+    .boxs .box{
+    background-color:#205abd ;
+    }
+    .text-box .btn-news{
+    background-color:#205abd ;
+}}
